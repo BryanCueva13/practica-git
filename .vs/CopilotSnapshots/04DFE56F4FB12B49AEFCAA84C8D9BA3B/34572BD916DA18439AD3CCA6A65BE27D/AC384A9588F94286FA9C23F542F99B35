@@ -1,0 +1,51 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Sistema de Nómina";
+}
+
+<div class="text-center">
+    @if (User.Identity?.IsAuthenticated == true)
+    {
+        <div class="jumbotron bg-primary text-white p-5 rounded">
+            <h1 class="display-4"><i class="fas fa-calculator"></i> Bienvenido de vuelta</h1>
+            <p class="lead">Hola @User.Identity.Name, ya has iniciado sesión correctamente.</p>
+            <a class="btn btn-light btn-lg" asp-page="/Dashboard" role="button">
+                <i class="fas fa-tachometer-alt"></i> Ir al Dashboard
+            </a>
+        </div>
+    }
+    else
+    {
+        <div class="jumbotron bg-light p-5 rounded">
+            <h1 class="display-4"><i class="fas fa-calculator"></i> Sistema de Nómina</h1>
+            <p class="lead">Sistema simple de registro y login para empleados.</p>
+            <hr class="my-4">
+            <p>Regístrate como empleado o inicia sesión para acceder al sistema.</p>
+            <div class="d-grid gap-2 d-md-block">
+                <a class="btn btn-primary btn-lg" asp-page="/Auth/Login" role="button">
+                    <i class="fas fa-sign-in-alt"></i> Iniciar Sesión
+                </a>
+                <a class="btn btn-success btn-lg" asp-page="/Auth/Register" role="button">
+                    <i class="fas fa-user-plus"></i> Registrarse
+                </a>
+            </div>
+        </div>
+
+        <div class="row mt-5">
+            <div class="col-md-6 offset-md-3">
+                <div class="card">
+                    <div class="card-body text-center">
+                        <i class="fas fa-shield-alt fa-3x text-primary mb-3"></i>
+                        <h5 class="card-title">Sistema Seguro y Simple</h5>
+                        <p class="card-text">Registro e inicio de sesión seguro para empleados con almacenamiento local de datos.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    }
+</div>
+
+@section Scripts {
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+}

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Limpiar Sesión</title>
+    <meta charset="utf-8">
+</head>
+<body>
+    <h1>Limpiando sesión...</h1>
+    <p>Eliminando cookies de autenticación...</p>
+    
+    <script>
+        // Eliminar todas las cookies relacionadas con la autenticación
+        document.cookie = "PayrollAuth=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;";
+        document.cookie = ".AspNetCore.Cookies=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;";
+        document.cookie = ".AspNetCore.Session=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;";
+        
+        // Limpiar localStorage si hay datos
+        if (typeof(Storage) !== "undefined") {
+            localStorage.clear();
+            sessionStorage.clear();
+        }
+        
+        // Redirigir después de limpiar
+        setTimeout(function() {
+            window.location.href = "http://localhost:5266/Auth/Login";
+        }, 2000);
+        
+        document.write("<p>? Cookies eliminadas</p>");
+        document.write("<p>? Almacenamiento local limpiado</p>");
+        document.write("<p>Redirigiendo a login en 2 segundos...</p>");
+    </script>
+</body>
+</html>

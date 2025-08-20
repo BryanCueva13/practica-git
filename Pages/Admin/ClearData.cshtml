@@ -1,0 +1,139 @@
+@page
+@model Aplicacion.Pages.Admin.ClearDataModel
+@{
+    ViewData["Title"] = "Borrar Datos";
+}
+
+<div class="row justify-content-center">
+    <div class="col-md-8">
+        <div class="card shadow">
+            <div class="card-header bg-danger text-white">
+                <h3><i class="fas fa-database"></i> Administración - Borrar Datos</h3>
+                <p class="mb-0">?? Esta acción eliminará TODOS los datos de la base de datos</p>
+            </div>
+            <div class="card-body">
+                @if (!string.IsNullOrEmpty(Model.Message))
+                {
+                    <div class="alert @(Model.Message.StartsWith("?") ? "alert-success" : Model.Message.StartsWith("?") ? "alert-info" : "alert-danger")" role="alert">
+                        @Model.Message
+                    </div>
+                }
+
+                @if (Model.DataCleared)
+                {
+                    <div class="alert alert-warning" role="alert">
+                        <h5><i class="fas fa-exclamation-triangle"></i> ¡Datos Eliminados!</h5>
+                        <p>La base de datos ha sido limpiada completamente.</p>
+                        <p><strong>Tu sesión también ha sido cerrada automáticamente.</strong></p>
+                        <hr>
+                        <div class="text-center">
+                            <a href="@Url.Page("/Auth/Login")" class="btn btn-primary btn-lg">
+                                <i class="fas fa-sign-in-alt"></i> Ir a Login
+                            </a>
+                        </div>
+                    </div>
+                }
+                else
+                {
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="card bg-light">
+                                <div class="card-body text-center">
+                                    <i class="fas fa-users fa-3x text-primary mb-3"></i>
+                                    <h4>@Model.EmployeeCount</h4>
+                                    <p class="mb-0">Empleados en la base de datos</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="card bg-light">
+                                <div class="card-body">
+                                    <h6><i class="fas fa-info-circle"></i> Estado de la Base de Datos</h6>
+                                    @if (Model.EmployeeCount > 0)
+                                    {
+                                        <span class="badge bg-warning">Contiene @Model.EmployeeCount registros</span>
+                                    }
+                                    else
+                                    {
+                                        <span class="badge bg-success">Base de datos vacía</span>
+                                    }
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <hr>
+
+                    @if (!Model.ShowConfirmation && Model.EmployeeCount > 0)
+                    {
+                        <div class="text-center">
+                            <h5>¿Estás seguro de que quieres borrar TODOS los datos?</h5>
+                            <p class="text-muted">Esta acción no se puede deshacer y cerrará todas las sesiones activas.</p>
+                            
+                            <form method="post" asp-page-handler="Confirm">
+                                <button type="submit" class="btn btn-warning btn-lg">
+                                    <i class="fas fa-exclamation-triangle"></i> Confirmar Borrado
+                                </button>
+                            </form>
+                        </div>
+                    }
+                    else if (Model.ShowConfirmation)
+                    {
+                        <div class="alert alert-danger text-center" role="alert">
+                            <h5><i class="fas fa-skull-crossbones"></i> ¡ÚLTIMA ADVERTENCIA!</h5>
+                            <p class="mb-3">Vas a eliminar <strong>@Model.EmployeeCount empleados</strong> de la base de datos.</p>
+                            <p class="mb-3"><strong>Esta acción NO se puede deshacer.</strong></p>
+                            <p class="mb-4"><strong>También cerrará automáticamente todas las sesiones activas.</strong></p>
+                            
+                            <div class="d-grid gap-2 d-md-flex justify-content-md-center">
+                                <form method="post" asp-page-handler="Clear" style="display: inline;">
+                                    <button type="submit" class="btn btn-danger btn-lg me-md-2">
+                                        <i class="fas fa-trash-alt"></i> SÍ, BORRAR TODO
+                                    </button>
+                                </form>
+                                <a href="@Url.Page("/Admin/ClearData")" class="btn btn-secondary btn-lg">
+                                    <i class="fas fa-times"></i> Cancelar
+                                </a>
+                            </div>
+                        </div>
+                    }
+                    else
+                    {
+                        <div class="text-center">
+                            <div class="alert alert-info" role="alert">
+                                <i class="fas fa-info-circle"></i> La base de datos ya está vacía.
+                            </div>
+                            <a href="@Url.Page("/Index")" class="btn btn-primary">
+                                <i class="fas fa-home"></i> Volver al Inicio
+                            </a>
+                        </div>
+                    }
+                }
+            </div>
+            <div class="card-footer text-muted">
+                <small>
+                    <i class="fas fa-warning"></i> 
+                    Esta página es solo para administración. Los datos borrados no se pueden recuperar.
+                </small>
+            </div>
+        </div>
+    </div>
+</div>
+
+@if (Model.DataCleared)
+{
+    <script>
+        // Limpiar cookies del navegador después de eliminar datos
+        document.cookie = "PayrollAuth=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;";
+        document.cookie = ".AspNetCore.Cookies=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;";
+        
+        // Redirigir a login después de 3 segundos
+        setTimeout(function() {
+            window.location.href = "@Url.Page("/Auth/Login")";
+        }, 3000);
+    </script>
+}
+
+@section Scripts {
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+}

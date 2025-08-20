@@ -1,0 +1,88 @@
+﻿using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Mvc;
+using Microsoft.AspNetCore.Mvc.RazorPages;
+using Aplicacion.Data;
+using Aplicacion.Models;
+using Microsoft.EntityFrameworkCore;
+using System.Security.Claims;
+
+namespace Aplicacion.Pages
+{
+    [Authorize]
+    public class ProfileModel : PageModel
+    {
+        private readonly ApplicationDbContext _context;
+
+        public ProfileModel(ApplicationDbContext context)
+        {
+            _context = context;
+        }
+
+        [BindProperty]
+        public Employee Employee { get; set; } = new();
+
+        public string? SuccessMessage { get; set; }
+        public string? ErrorMessage { get; set; }
+
+        public async Task<IActionResult> OnGetAsync()
+        {
+            var userId = User.FindFirstValue(ClaimTypes.NameIdentifier);
+            if (userId == null)
+            {
+                return RedirectToPage("/Auth/Login");
+            }
+
+            var employee = await _context.Employees.FindAsync(int.Parse(userId));
+            if (employee == null)
+            {
+                return RedirectToPage("/Auth/Login");
+            }
+
+            Employee = employee;
+            return Page();
+        }
+
+        public async Task<IActionResult> OnPostAsync()
+        {
+            var userId = User.FindFirstValue(ClaimTypes.NameIdentifier);
+            if (userId == null)
+            {
+                return RedirectToPage("/Auth/Login");
+            }
+
+            var existingEmployee = await _context.Employees.FindAsync(int.Parse(userId));
+            if (existingEmployee == null)
+            {
+                return RedirectToPage("/Auth/Login");
+            }
+
+            // Update only allowed fields (not password, email, salary)
+            existingEmployee.FirstName = Employee.FirstName;
+            existingEmployee.LastName = Employee.LastName;
+            existingEmployee.Phone = Employee.Phone;
+            existingEmployee.Address = Employee.Address;
+
+            // Validate the model
+            ModelState.Clear();
+            if (!TryValidateModel(existingEmployee))
+            {
+                Employee = existingEmployee;
+                return Page();
+            }
+
+            try
+            {
+                await _context.SaveChangesAsync();
+                SuccessMessage = "Perfil actualizado correctamente";
+                Employee = existingEmployee;
+            }
+            catch
+            {
+                ErrorMessage = "Error al actualizar el perfil";
+                Employee = existingEmployee;
+            }
+
+            return Page();
+        }
+    }
+}

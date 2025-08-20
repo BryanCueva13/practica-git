@@ -1,0 +1,96 @@
+﻿@page
+@model Aplicacion.Pages.DashboardModel
+@{
+    ViewData["Title"] = "Dashboard";
+}
+
+<div class="row justify-content-center">
+    <div class="col-md-8">
+        <div class="card shadow">
+            <div class="card-header bg-success text-white text-center">
+                <h2><i class="fas fa-check-circle"></i> ¡Login Exitoso!</h2>
+                <p class="mb-0">Has iniciado sesión correctamente en el Sistema de Nómina</p>
+            </div>
+            <div class="card-body text-center">
+                <div class="mb-4">
+                    <i class="fas fa-user-circle fa-5x text-success mb-3"></i>
+                    <h3 class="text-success">Bienvenido, @Model.EmployeeName</h3>
+                </div>
+
+                <div class="row">
+                    <div class="col-md-6 mb-3">
+                        <div class="card bg-light">
+                            <div class="card-body">
+                                <h6><i class="fas fa-user"></i> Nombre Completo</h6>
+                                <p class="mb-0 fw-bold">@Model.EmployeeName</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <div class="card bg-light">
+                            <div class="card-body">
+                                <h6><i class="fas fa-briefcase"></i> Puesto</h6>
+                                <p class="mb-0 fw-bold">@Model.Position</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="col-12 mb-3">
+                        <div class="card bg-light">
+                            <div class="card-body">
+                                <h6><i class="fas fa-envelope"></i> Email</h6>
+                                <p class="mb-0 fw-bold">@Model.Email</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="alert alert-success" role="alert">
+                    <i class="fas fa-info-circle"></i> 
+                    <strong>¡Perfecto!</strong> Tu sesión está activa y puedes usar el sistema de nómina.
+                </div>
+
+                <div class="d-grid gap-2 d-md-block">
+                    <button type="button" class="btn btn-outline-primary btn-lg" data-bs-toggle="modal" data-bs-target="#logoutModal">
+                        <i class="fas fa-sign-out-alt"></i> Cerrar Sesión
+                    </button>
+                </div>
+            </div>
+            <div class="card-footer text-muted text-center">
+                <small>Sesión iniciada el @DateTime.Now.ToString("dd/MM/yyyy HH:mm")</small>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal de confirmación de logout -->
+<div class="modal fade" id="logoutModal" tabindex="-1" aria-labelledby="logoutModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="logoutModalLabel">
+                    <i class="fas fa-sign-out-alt"></i> Confirmar Logout
+                </h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <p>¿Estás seguro de que quieres cerrar tu sesión?</p>
+                <p class="text-muted">Serás redirigido a la página principal.</p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">
+                    <i class="fas fa-times"></i> Cancelar
+                </button>
+                <a href="@Url.Page("/Auth/Logout")" class="btn btn-primary">
+                    <i class="fas fa-sign-out-alt"></i> Sí, Cerrar Sesión
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+}

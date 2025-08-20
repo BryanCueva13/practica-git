@@ -1,0 +1,42 @@
+﻿using Microsoft.AspNetCore.Authentication;
+using Microsoft.AspNetCore.Authentication.Cookies;
+using Microsoft.AspNetCore.Mvc;
+using Microsoft.AspNetCore.Mvc.RazorPages;
+
+namespace Aplicacion.Pages.Auth
+{
+    public class LogoutModel : PageModel
+    {
+        public async Task<IActionResult> OnGetAsync()
+        {
+            try
+            {
+                // Clear the authentication cookie
+                await HttpContext.SignOutAsync(CookieAuthenticationDefaults.AuthenticationScheme);
+                
+                // Clear all session data if session exists
+                if (HttpContext.Session != null)
+                {
+                    HttpContext.Session.Clear();
+                }
+                
+                // Add a temporary message to indicate successful logout
+                TempData["LogoutSuccess"] = "Has cerrado sesión correctamente.";
+                
+                // Redirect to home page
+                return RedirectToPage("/Index");
+            }
+            catch (Exception)
+            {
+                // If something goes wrong, still redirect to home
+                return RedirectToPage("/Index");
+            }
+        }
+        
+        public async Task<IActionResult> OnPostAsync()
+        {
+            // Also handle POST requests for logout
+            return await OnGetAsync();
+        }
+    }
+}

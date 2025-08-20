@@ -1,0 +1,462 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\david\\source\\repos\\Aplicacion\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D4C802EB-35D3-435F-BA92-BCC417C06A2E}|Aplicacion.csproj|c:\\users\\david\\source\\repos\\aplicacion\\models\\viewmodels\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4C802EB-35D3-435F-BA92-BCC417C06A2E}|Aplicacion.csproj|solutionrelative:models\\viewmodels\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4C802EB-35D3-435F-BA92-BCC417C06A2E}|Aplicacion.csproj|c:\\users\\david\\source\\repos\\aplicacion\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4C802EB-35D3-435F-BA92-BCC417C06A2E}|Aplicacion.csproj|solutionrelative:models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4C802EB-35D3-435F-BA92-BCC417C06A2E}|Aplicacion.csproj|c:\\users\\david\\source\\repos\\aplicacion\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4C802EB-35D3-435F-BA92-BCC417C06A2E}|Aplicacion.csproj|solutionrelative:data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4C802EB-35D3-435F-BA92-BCC417C06A2E}|Aplicacion.csproj|c:\\users\\david\\source\\repos\\aplicacion\\models\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4C802EB-35D3-435F-BA92-BCC417C06A2E}|Aplicacion.csproj|solutionrelative:models\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4C802EB-35D3-435F-BA92-BCC417C06A2E}|Aplicacion.csproj|c:\\users\\david\\source\\repos\\aplicacion\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4C802EB-35D3-435F-BA92-BCC417C06A2E}|Aplicacion.csproj|solutionrelative:services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4C802EB-35D3-435F-BA92-BCC417C06A2E}|Aplicacion.csproj|c:\\users\\david\\source\\repos\\aplicacion\\pages\\auth\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4C802EB-35D3-435F-BA92-BCC417C06A2E}|Aplicacion.csproj|solutionrelative:pages\\auth\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4C802EB-35D3-435F-BA92-BCC417C06A2E}|Aplicacion.csproj|c:\\users\\david\\source\\repos\\aplicacion\\pages\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D4C802EB-35D3-435F-BA92-BCC417C06A2E}|Aplicacion.csproj|solutionrelative:pages\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4C802EB-35D3-435F-BA92-BCC417C06A2E}|Aplicacion.csproj|c:\\users\\david\\source\\repos\\aplicacion\\pages\\auth\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4C802EB-35D3-435F-BA92-BCC417C06A2E}|Aplicacion.csproj|solutionrelative:pages\\auth\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4C802EB-35D3-435F-BA92-BCC417C06A2E}|Aplicacion.csproj|c:\\users\\david\\source\\repos\\aplicacion\\pages\\auth\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D4C802EB-35D3-435F-BA92-BCC417C06A2E}|Aplicacion.csproj|solutionrelative:pages\\auth\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4C802EB-35D3-435F-BA92-BCC417C06A2E}|Aplicacion.csproj|c:\\users\\david\\source\\repos\\aplicacion\\pages\\dashboard.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4C802EB-35D3-435F-BA92-BCC417C06A2E}|Aplicacion.csproj|solutionrelative:pages\\dashboard.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4C802EB-35D3-435F-BA92-BCC417C06A2E}|Aplicacion.csproj|c:\\users\\david\\source\\repos\\aplicacion\\pages\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D4C802EB-35D3-435F-BA92-BCC417C06A2E}|Aplicacion.csproj|solutionrelative:pages\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4C802EB-35D3-435F-BA92-BCC417C06A2E}|Aplicacion.csproj|c:\\users\\david\\source\\repos\\aplicacion\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4C802EB-35D3-435F-BA92-BCC417C06A2E}|Aplicacion.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4C802EB-35D3-435F-BA92-BCC417C06A2E}|Aplicacion.csproj|c:\\users\\david\\source\\repos\\aplicacion\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D4C802EB-35D3-435F-BA92-BCC417C06A2E}|Aplicacion.csproj|solutionrelative:pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4C802EB-35D3-435F-BA92-BCC417C06A2E}|Aplicacion.csproj|c:\\users\\david\\source\\repos\\aplicacion\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D4C802EB-35D3-435F-BA92-BCC417C06A2E}|Aplicacion.csproj|solutionrelative:pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4C802EB-35D3-435F-BA92-BCC417C06A2E}|Aplicacion.csproj|c:\\users\\david\\source\\repos\\aplicacion\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D4C802EB-35D3-435F-BA92-BCC417C06A2E}|Aplicacion.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4C802EB-35D3-435F-BA92-BCC417C06A2E}|Aplicacion.csproj|c:\\users\\david\\source\\repos\\aplicacion\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{D4C802EB-35D3-435F-BA92-BCC417C06A2E}|Aplicacion.csproj|solutionrelative:wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4C802EB-35D3-435F-BA92-BCC417C06A2E}|Aplicacion.csproj|c:\\users\\david\\source\\repos\\aplicacion\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}|",
+      "RelativeMoniker": "D:0:0:{D4C802EB-35D3-435F-BA92-BCC417C06A2E}|Aplicacion.csproj|solutionrelative:readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4C802EB-35D3-435F-BA92-BCC417C06A2E}|Aplicacion.csproj|c:\\users\\david\\source\\repos\\aplicacion\\verificar-proyecto.bat||{3B902123-F8A7-4915-9F01-361F908088D0}|",
+      "RelativeMoniker": "D:0:0:{D4C802EB-35D3-435F-BA92-BCC417C06A2E}|Aplicacion.csproj|solutionrelative:verificar-proyecto.bat||{3B902123-F8A7-4915-9F01-361F908088D0}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4C802EB-35D3-435F-BA92-BCC417C06A2E}|Aplicacion.csproj|c:\\users\\david\\source\\repos\\aplicacion\\pages\\auth\\logout.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4C802EB-35D3-435F-BA92-BCC417C06A2E}|Aplicacion.csproj|solutionrelative:pages\\auth\\logout.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4C802EB-35D3-435F-BA92-BCC417C06A2E}|Aplicacion.csproj|c:\\users\\david\\source\\repos\\aplicacion\\limpiar-database.bat||{3B902123-F8A7-4915-9F01-361F908088D0}|",
+      "RelativeMoniker": "D:0:0:{D4C802EB-35D3-435F-BA92-BCC417C06A2E}|Aplicacion.csproj|solutionrelative:limpiar-database.bat||{3B902123-F8A7-4915-9F01-361F908088D0}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4C802EB-35D3-435F-BA92-BCC417C06A2E}|Aplicacion.csproj|c:\\users\\david\\source\\repos\\aplicacion\\pages\\admin\\cleardata.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4C802EB-35D3-435F-BA92-BCC417C06A2E}|Aplicacion.csproj|solutionrelative:pages\\admin\\cleardata.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4C802EB-35D3-435F-BA92-BCC417C06A2E}|Aplicacion.csproj|c:\\users\\david\\source\\repos\\aplicacion\\pages\\admin\\cleardata.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D4C802EB-35D3-435F-BA92-BCC417C06A2E}|Aplicacion.csproj|solutionrelative:pages\\admin\\cleardata.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4C802EB-35D3-435F-BA92-BCC417C06A2E}|Aplicacion.csproj|c:\\users\\david\\source\\repos\\aplicacion\\limpiar-sesion.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D4C802EB-35D3-435F-BA92-BCC417C06A2E}|Aplicacion.csproj|solutionrelative:limpiar-sesion.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4C802EB-35D3-435F-BA92-BCC417C06A2E}|Aplicacion.csproj|c:\\users\\david\\source\\repos\\aplicacion\\pages\\auth\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D4C802EB-35D3-435F-BA92-BCC417C06A2E}|Aplicacion.csproj|solutionrelative:pages\\auth\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4C802EB-35D3-435F-BA92-BCC417C06A2E}|Aplicacion.csproj|c:\\users\\david\\source\\repos\\aplicacion\\pages\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D4C802EB-35D3-435F-BA92-BCC417C06A2E}|Aplicacion.csproj|solutionrelative:pages\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4C802EB-35D3-435F-BA92-BCC417C06A2E}|Aplicacion.csproj|c:\\users\\david\\source\\repos\\aplicacion\\pages\\profile.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4C802EB-35D3-435F-BA92-BCC417C06A2E}|Aplicacion.csproj|solutionrelative:pages\\profile.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Profile.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\david\\source\\repos\\Aplicacion\\Pages\\Profile.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Profile.cshtml.cs",
+              "ToolTip": "C:\\Users\\david\\source\\repos\\Aplicacion\\Pages\\Profile.cshtml.cs",
+              "RelativeToolTip": "Pages\\Profile.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T22:26:41.521Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Profile.cshtml",
+              "DocumentMoniker": "C:\\Users\\david\\source\\repos\\Aplicacion\\Pages\\Profile.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Profile.cshtml",
+              "ToolTip": "C:\\Users\\david\\source\\repos\\Aplicacion\\Pages\\Profile.cshtml",
+              "RelativeToolTip": "Pages\\Profile.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-16T22:26:41.441Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Logout.cshtml",
+              "DocumentMoniker": "C:\\Users\\david\\source\\repos\\Aplicacion\\Pages\\Auth\\Logout.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Auth\\Logout.cshtml",
+              "ToolTip": "C:\\Users\\david\\source\\repos\\Aplicacion\\Pages\\Auth\\Logout.cshtml",
+              "RelativeToolTip": "Pages\\Auth\\Logout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-16T22:26:41.363Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "limpiar-sesion.html",
+              "DocumentMoniker": "C:\\Users\\david\\source\\repos\\Aplicacion\\limpiar-sesion.html",
+              "RelativeDocumentMoniker": "limpiar-sesion.html",
+              "ToolTip": "C:\\Users\\david\\source\\repos\\Aplicacion\\limpiar-sesion.html",
+              "RelativeToolTip": "limpiar-sesion.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-08-16T22:17:10.868Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ClearData.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\david\\source\\repos\\Aplicacion\\Pages\\Admin\\ClearData.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Admin\\ClearData.cshtml.cs",
+              "ToolTip": "C:\\Users\\david\\source\\repos\\Aplicacion\\Pages\\Admin\\ClearData.cshtml.cs",
+              "RelativeToolTip": "Pages\\Admin\\ClearData.cshtml.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAABRwEIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T22:10:28.438Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\david\\source\\repos\\Aplicacion\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\david\\source\\repos\\Aplicacion\\Services\\AuthService.cs",
+              "RelativeToolTip": "Services\\AuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T21:01:47.844Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RegisterViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\david\\source\\repos\\Aplicacion\\Models\\ViewModels\\RegisterViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\ViewModels\\RegisterViewModel.cs",
+              "ToolTip": "C:\\Users\\david\\source\\repos\\Aplicacion\\Models\\ViewModels\\RegisterViewModel.cs",
+              "RelativeToolTip": "Models\\ViewModels\\RegisterViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T21:01:17.707Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\david\\source\\repos\\Aplicacion\\Models\\ViewModels\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\ViewModels\\LoginViewModel.cs",
+              "ToolTip": "C:\\Users\\david\\source\\repos\\Aplicacion\\Models\\ViewModels\\LoginViewModel.cs",
+              "RelativeToolTip": "Models\\ViewModels\\LoginViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T21:00:52.537Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\david\\source\\repos\\Aplicacion\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\david\\source\\repos\\Aplicacion\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T21:00:30.362Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\david\\source\\repos\\Aplicacion\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "Models\\Employee.cs",
+              "ToolTip": "C:\\Users\\david\\source\\repos\\Aplicacion\\Models\\Employee.cs",
+              "RelativeToolTip": "Models\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T20:59:31.701Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ClearData.cshtml",
+              "DocumentMoniker": "C:\\Users\\david\\source\\repos\\Aplicacion\\Pages\\Admin\\ClearData.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Admin\\ClearData.cshtml",
+              "ToolTip": "C:\\Users\\david\\source\\repos\\Aplicacion\\Pages\\Admin\\ClearData.cshtml",
+              "RelativeToolTip": "Pages\\Admin\\ClearData.cshtml",
+              "ViewState": "AgIAAIgAAAAAAAAAAIBJwIoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-16T22:11:24.97Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\david\\source\\repos\\Aplicacion\\README.md",
+              "RelativeDocumentMoniker": "README.md",
+              "ToolTip": "C:\\Users\\david\\source\\repos\\Aplicacion\\README.md",
+              "RelativeToolTip": "README.md",
+              "ViewState": "AgIAAN8AAAAAAAAAAIBJwOEAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-08-16T21:14:38.398Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "limpiar-database.bat",
+              "DocumentMoniker": "C:\\Users\\david\\source\\repos\\Aplicacion\\limpiar-database.bat",
+              "RelativeDocumentMoniker": "limpiar-database.bat",
+              "ToolTip": "C:\\Users\\david\\source\\repos\\Aplicacion\\limpiar-database.bat",
+              "RelativeToolTip": "limpiar-database.bat",
+              "ViewState": "AgIAADMAAAAAAAAAAIBJwDUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000614|",
+              "WhenOpened": "2025-08-16T22:05:32.031Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Logout.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\david\\source\\repos\\Aplicacion\\Pages\\Auth\\Logout.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Auth\\Logout.cshtml.cs",
+              "ToolTip": "C:\\Users\\david\\source\\repos\\Aplicacion\\Pages\\Auth\\Logout.cshtml.cs",
+              "RelativeToolTip": "Pages\\Auth\\Logout.cshtml.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAABRwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T21:46:54.877Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "verificar-proyecto.bat",
+              "DocumentMoniker": "C:\\Users\\david\\source\\repos\\Aplicacion\\verificar-proyecto.bat",
+              "RelativeDocumentMoniker": "verificar-proyecto.bat",
+              "ToolTip": "C:\\Users\\david\\source\\repos\\Aplicacion\\verificar-proyecto.bat",
+              "RelativeToolTip": "verificar-proyecto.bat",
+              "ViewState": "AgIAAGIAAAAAAAAAAIBJwGQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000614|",
+              "WhenOpened": "2025-08-16T21:15:02.021Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Login.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\david\\source\\repos\\Aplicacion\\Pages\\Auth\\Login.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Auth\\Login.cshtml.cs",
+              "ToolTip": "C:\\Users\\david\\source\\repos\\Aplicacion\\Pages\\Auth\\Login.cshtml.cs",
+              "RelativeToolTip": "Pages\\Auth\\Login.cshtml.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAABBwEUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T21:02:17.742Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\david\\source\\repos\\Aplicacion\\Pages\\Auth\\Login.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Auth\\Login.cshtml",
+              "ToolTip": "C:\\Users\\david\\source\\repos\\Aplicacion\\Pages\\Auth\\Login.cshtml",
+              "RelativeToolTip": "Pages\\Auth\\Login.cshtml",
+              "ViewState": "AgIAAEUAAAAAAAAAAIBJwEcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-16T21:03:32.788Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\david\\source\\repos\\Aplicacion\\Pages\\Auth\\Register.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Auth\\Register.cshtml",
+              "ToolTip": "C:\\Users\\david\\source\\repos\\Aplicacion\\Pages\\Auth\\Register.cshtml",
+              "RelativeToolTip": "Pages\\Auth\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-16T21:04:56.468Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\david\\source\\repos\\Aplicacion\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\david\\source\\repos\\Aplicacion\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "wwwroot\\css\\site.css",
+              "ViewState": "AgIAAG4AAAAAAAAAAIBJwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-08-16T21:12:40.686Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\david\\source\\repos\\Aplicacion\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\david\\source\\repos\\Aplicacion\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAgAAAAAAAAAAEBVwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-16T21:09:06.726Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\david\\source\\repos\\Aplicacion\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Index.cshtml",
+              "ToolTip": "C:\\Users\\david\\source\\repos\\Aplicacion\\Pages\\Index.cshtml",
+              "RelativeToolTip": "Pages\\Index.cshtml",
+              "ViewState": "AgIAADgAAAAAAAAAAABRwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-16T21:08:06.354Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\david\\source\\repos\\Aplicacion\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\david\\source\\repos\\Aplicacion\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Pages\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAGcAAAAAAAAAAABBwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-16T21:07:38.126Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\david\\source\\repos\\Aplicacion\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\david\\source\\repos\\Aplicacion\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAEBVwAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T21:07:04.622Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\david\\source\\repos\\Aplicacion\\Pages\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Dashboard.cshtml",
+              "ToolTip": "C:\\Users\\david\\source\\repos\\Aplicacion\\Pages\\Dashboard.cshtml",
+              "RelativeToolTip": "Pages\\Dashboard.cshtml",
+              "ViewState": "AgIAAEQAAAAAAAAAAABRwEcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-16T21:06:09.457Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Dashboard.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\david\\source\\repos\\Aplicacion\\Pages\\Dashboard.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Dashboard.cshtml.cs",
+              "ToolTip": "C:\\Users\\david\\source\\repos\\Aplicacion\\Pages\\Dashboard.cshtml.cs",
+              "RelativeToolTip": "Pages\\Dashboard.cshtml.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAEBVwDsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T21:05:37.036Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Register.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\david\\source\\repos\\Aplicacion\\Pages\\Auth\\Register.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Auth\\Register.cshtml.cs",
+              "ToolTip": "C:\\Users\\david\\source\\repos\\Aplicacion\\Pages\\Auth\\Register.cshtml.cs",
+              "RelativeToolTip": "Pages\\Auth\\Register.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T21:04:10.097Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

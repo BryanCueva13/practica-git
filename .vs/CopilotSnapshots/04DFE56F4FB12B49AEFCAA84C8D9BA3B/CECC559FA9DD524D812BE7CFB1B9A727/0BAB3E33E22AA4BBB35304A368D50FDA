@@ -1,0 +1,44 @@
+﻿@echo off
+echo ================================================
+echo     BORRAR DATOS - SISTEMA DE NOMINA
+echo ================================================
+echo.
+
+echo [1/3] Deteniendo la aplicacion si esta corriendo...
+taskkill /F /IM "Aplicacion.exe" >nul 2>&1
+taskkill /F /IM "dotnet.exe" >nul 2>&1
+
+echo.
+echo [2/3] Eliminando COMPLETAMENTE la base de datos...
+if exist "payroll.db" (
+    del "payroll.db"
+    echo ✓ Base de datos eliminada completamente
+) else (
+    echo ℹ Base de datos no encontrada
+)
+
+echo.
+echo [3/3] Limpiando archivos temporales de SQLite...
+if exist "payroll.db-shm" (
+    del "payroll.db-shm"
+    echo ✓ Archivos SHM eliminados
+)
+if exist "payroll.db-wal" (
+    del "payroll.db-wal"
+    echo ✓ Archivos WAL eliminados
+)
+
+echo.
+echo ================================================
+echo     DATOS COMPLETAMENTE BORRADOS
+echo ================================================
+echo.
+echo ✓ Todos los datos han sido eliminados
+echo ✓ La base de datos sera recreada automaticamente
+echo ✓ Tendras que registrar nuevos empleados
+echo.
+echo Para ejecutar la aplicacion:
+echo   dotnet run
+echo.
+echo ================================================
+pause

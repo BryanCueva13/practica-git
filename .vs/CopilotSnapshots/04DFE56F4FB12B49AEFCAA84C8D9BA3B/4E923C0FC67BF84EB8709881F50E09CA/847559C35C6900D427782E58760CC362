@@ -1,0 +1,24 @@
+﻿using Microsoft.AspNetCore.Authentication;
+using Microsoft.AspNetCore.Authentication.Cookies;
+using Microsoft.AspNetCore.Mvc;
+using Microsoft.AspNetCore.Mvc.RazorPages;
+
+namespace Aplicacion.Pages.Auth
+{
+    public class LogoutModel : PageModel
+    {
+        public async Task<IActionResult> OnGetAsync()
+        {
+            // Sign out immediately
+            await HttpContext.SignOutAsync(CookieAuthenticationDefaults.AuthenticationScheme);
+            
+            // Force redirect to Index page without any conditions
+            return LocalRedirect("~/");
+        }
+
+        public async Task<IActionResult> OnPostAsync()
+        {
+            return await OnGetAsync();
+        }
+    }
+}

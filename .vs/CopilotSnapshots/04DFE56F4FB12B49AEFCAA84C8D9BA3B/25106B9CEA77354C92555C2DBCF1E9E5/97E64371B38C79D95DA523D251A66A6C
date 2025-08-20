@@ -1,0 +1,140 @@
+﻿@page
+@model Aplicacion.Pages.Auth.RegisterModel
+@{
+    ViewData["Title"] = "Registro de Empleado";
+}
+
+<div class="row justify-content-center">
+    <div class="col-md-8 col-lg-6">
+        <div class="card shadow">
+            <div class="card-header bg-success text-white text-center">
+                <h3><i class="fas fa-user-plus"></i> Registro de Empleado</h3>
+                <p class="mb-0">Sistema de Nómina</p>
+            </div>
+            <div class="card-body">
+                @if (!string.IsNullOrEmpty(Model.ErrorMessage))
+                {
+                    <div class="alert alert-danger" role="alert">
+                        <i class="fas fa-exclamation-triangle"></i> @Model.ErrorMessage
+                    </div>
+                }
+
+                @if (!string.IsNullOrEmpty(Model.SuccessMessage))
+                {
+                    <div class="alert alert-success" role="alert">
+                        <i class="fas fa-check-circle"></i> @Model.SuccessMessage
+                        <br>
+                        <a asp-page="/Auth/Login" class="btn btn-success btn-sm mt-2">
+                            <i class="fas fa-sign-in-alt"></i> Ir a Iniciar Sesión
+                        </a>
+                    </div>
+                }
+
+                <form method="post">
+                    <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+                    
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label asp-for="RegisterViewModel.FirstName" class="form-label">
+                                <i class="fas fa-user"></i> Nombre *
+                            </label>
+                            <input asp-for="RegisterViewModel.FirstName" class="form-control" placeholder="Nombre" />
+                            <span asp-validation-for="RegisterViewModel.FirstName" class="text-danger"></span>
+                        </div>
+
+                        <div class="col-md-6 mb-3">
+                            <label asp-for="RegisterViewModel.LastName" class="form-label">
+                                <i class="fas fa-user"></i> Apellido *
+                            </label>
+                            <input asp-for="RegisterViewModel.LastName" class="form-control" placeholder="Apellido" />
+                            <span asp-validation-for="RegisterViewModel.LastName" class="text-danger"></span>
+                        </div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label asp-for="RegisterViewModel.Email" class="form-label">
+                            <i class="fas fa-envelope"></i> Email *
+                        </label>
+                        <input asp-for="RegisterViewModel.Email" class="form-control" placeholder="ejemplo@correo.com" />
+                        <span asp-validation-for="RegisterViewModel.Email" class="text-danger"></span>
+                    </div>
+
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label asp-for="RegisterViewModel.Password" class="form-label">
+                                <i class="fas fa-lock"></i> Contraseña *
+                            </label>
+                            <input asp-for="RegisterViewModel.Password" class="form-control" placeholder="Mínimo 6 caracteres" />
+                            <span asp-validation-for="RegisterViewModel.Password" class="text-danger"></span>
+                        </div>
+
+                        <div class="col-md-6 mb-3">
+                            <label asp-for="RegisterViewModel.ConfirmPassword" class="form-label">
+                                <i class="fas fa-lock"></i> Confirmar Contraseña *
+                            </label>
+                            <input asp-for="RegisterViewModel.ConfirmPassword" class="form-control" placeholder="Repetir contraseña" />
+                            <span asp-validation-for="RegisterViewModel.ConfirmPassword" class="text-danger"></span>
+                        </div>
+                    </div>
+
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label asp-for="RegisterViewModel.Phone" class="form-label">
+                                <i class="fas fa-phone"></i> Teléfono
+                            </label>
+                            <input asp-for="RegisterViewModel.Phone" class="form-control" placeholder="Número de teléfono" />
+                            <span asp-validation-for="RegisterViewModel.Phone" class="text-danger"></span>
+                        </div>
+
+                        <div class="col-md-6 mb-3">
+                            <label asp-for="RegisterViewModel.Position" class="form-label">
+                                <i class="fas fa-briefcase"></i> Puesto *
+                            </label>
+                            <input asp-for="RegisterViewModel.Position" class="form-control" placeholder="Cargo/Puesto de trabajo" />
+                            <span asp-validation-for="RegisterViewModel.Position" class="text-danger"></span>
+                        </div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label asp-for="RegisterViewModel.Address" class="form-label">
+                            <i class="fas fa-map-marker-alt"></i> Dirección
+                        </label>
+                        <textarea asp-for="RegisterViewModel.Address" class="form-control" rows="2" placeholder="Dirección completa"></textarea>
+                        <span asp-validation-for="RegisterViewModel.Address" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-3">
+                        <label asp-for="RegisterViewModel.Salary" class="form-label">
+                            <i class="fas fa-dollar-sign"></i> Salario *
+                        </label>
+                        <div class="input-group">
+                            <span class="input-group-text">$</span>
+                            <input asp-for="RegisterViewModel.Salary" class="form-control" placeholder="0.00" step="0.01" />
+                        </div>
+                        <span asp-validation-for="RegisterViewModel.Salary" class="text-danger"></span>
+                    </div>
+
+                    <div class="d-grid gap-2">
+                        <button type="submit" class="btn btn-success btn-lg">
+                            <i class="fas fa-user-plus"></i> Registrar Empleado
+                        </button>
+                    </div>
+                </form>
+
+                <hr>
+                
+                <div class="text-center">
+                    <p class="mb-0">¿Ya tienes una cuenta?</p>
+                    <a asp-page="/Auth/Login" class="btn btn-outline-primary">
+                        <i class="fas fa-sign-in-alt"></i> Iniciar Sesión
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+}

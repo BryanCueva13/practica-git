@@ -1,0 +1,18 @@
+﻿using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Mvc.RazorPages;
+
+namespace Aplicacion.Pages
+{
+    [Authorize]
+    public class DashboardModel : PageModel
+    {
+        public string EmployeeName { get; set; } = string.Empty;
+        public string Position { get; set; } = string.Empty;
+
+        public void OnGet()
+        {
+            EmployeeName = User.Identity?.Name ?? "Usuario";
+            Position = User.Claims.FirstOrDefault(c => c.Type == "Position")?.Value ?? "Empleado";
+        }
+    }
+}
